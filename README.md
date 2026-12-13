@@ -1,4 +1,4 @@
-# Atividade 3 — Aprendizado Não Supervisionado (RealWaste)
+# Atividade — Aprendizado Não Supervisionado (RealWaste)
 
 Projeto desenvolvido para a disciplina **DCT1401 — Inteligência Artificial**, da Universidade Federal do Rio Grande do Norte (UFRN). O objetivo é explorar técnicas de **redução de dimensionalidade** e **agrupamento não supervisionado** aplicadas ao conjunto de imagens [RealWaste](https://github.com/).
 
